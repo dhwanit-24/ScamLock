@@ -148,7 +148,7 @@ class _ConfirmLockScreenState extends State<ConfirmLockScreen> {
                       Padding(
                         padding: const EdgeInsets.only(top: 2),
                         child: Text(
-                          'G Number: ${person['g_number']}',
+                          'GST Number: ${person['g_number']}',
                           style: AppTypography.bodySm,
                         ),
                       ),
@@ -157,7 +157,7 @@ class _ConfirmLockScreenState extends State<ConfirmLockScreen> {
                       Padding(
                         padding: const EdgeInsets.only(top: 2),
                         child: Text(
-                          'A Number: ${person['a_number']}',
+                          'Adhaar Number: ${person['a_number']}',
                           style: AppTypography.bodySm,
                         ),
                       ),

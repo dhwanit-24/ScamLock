@@ -278,7 +278,7 @@ class _MyLocksScreenState extends State<MyLocksScreen>
                                           padding: const EdgeInsets
                                               .only(top: 2),
                                           child: Text(
-                                            'A Number: ${person['a_number']}',
+                                            'Adhaar number : ${person['a_number']}',
                                             style: AppTypography.bodySm,
                                           ),
                                         ),

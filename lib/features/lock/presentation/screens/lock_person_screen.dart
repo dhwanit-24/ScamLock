@@ -147,7 +147,7 @@ class _LockPersonScreenState extends State<LockPersonScreen> {
                 const SizedBox(height: AppSpacing.md),
                 const Text(
                   'Add the details you have. Only phone number is '
-                      'required — G/A numbers help catch repeat scammers.',
+                      'required, GST and Adhaar numbers help catch repeat scammers.',
                   style: AppTypography.bodySm,
                 ),
                 const SizedBox(height: AppSpacing.lg),
@@ -211,7 +211,7 @@ class _LockPersonScreenState extends State<LockPersonScreen> {
                     ),
                   ],
                   decoration: const InputDecoration(
-                    labelText: 'G Number (optional)',
+                    labelText: 'GST number (optional)',
                     hintText: '15 alphanumeric characters',
                     prefixIcon: Icon(
                       Icons.badge_outlined,
@@ -226,7 +226,7 @@ class _LockPersonScreenState extends State<LockPersonScreen> {
                     }
 
                     if (!RegExp(r'^[A-Z0-9]{15}$').hasMatch(gNumber)) {
-                      return 'G Number must contain exactly 15 alphanumeric characters.';
+                      return 'GST Number INVALID.';
                     }
 
                     return null;
@@ -242,7 +242,7 @@ class _LockPersonScreenState extends State<LockPersonScreen> {
                     FilteringTextInputFormatter.digitsOnly,
                   ],
                   decoration: const InputDecoration(
-                    labelText: 'A Number (optional)',
+                    labelText: 'Adhaar Number (optional)',
                     hintText: '12 digits',
                     prefixIcon: Icon(
                       Icons.pin_outlined,
@@ -257,7 +257,7 @@ class _LockPersonScreenState extends State<LockPersonScreen> {
                     }
 
                     if (!RegExp(r'^\d{12}$').hasMatch(digits)) {
-                      return 'A Number must contain exactly 12 digits.';
+                      return 'Adhaar Number INVALID.';
                     }
 
                     return null;

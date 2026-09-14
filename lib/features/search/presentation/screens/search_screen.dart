@@ -97,7 +97,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     autofocus: true,
                     style: AppTypography.body,
                     decoration: const InputDecoration(
-                      labelText: 'Phone, G Number, or Name',
+                      labelText: 'Phone, GST/Adhaar Number, or Name',
                       prefixIcon: Icon(Icons.search, color: AppColors.ink),
                     ),
                     onSubmitted: (_) => _performSearch(),
@@ -156,7 +156,7 @@ class _SearchScreenState extends State<SearchScreen> {
                     child: Padding(
                       padding: EdgeInsets.all(AppSpacing.lg),
                       child: Text(
-                        'Enter a phone number, G Number, or name to search.',
+                        'Enter a phone number, GST/Adhaar Number, or name to search.',
                         textAlign: TextAlign.center,
                         style: AppTypography.body,
                       ),

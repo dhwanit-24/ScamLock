@@ -236,7 +236,7 @@ class _HomeScreenState extends State<HomeScreen>
                             style: AppTypography.body,
                             decoration: const InputDecoration(
                               labelText:
-                              'Search by phone, G Number, or Name',
+                              'Search by phone, Adhaar/GST no, or Name',
                               prefixIcon: Icon(
                                 Icons.search,
                                 color: AppColors.ink,
